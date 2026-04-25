@@ -1,0 +1,47 @@
+body{ min-width: 300px;
+}
+
+
+
+
+#input{
+    width: 100%;
+    box-sizing: border-box;
+    padding: 5px;
+    margin-bottom: 10px;
+    border: 1px solid lightgray;
+}
+#input:focus{
+    outline: none;
+    border-color: lightgreen;
+}
+button{
+    color: white;
+    background-color: lightgreen;
+    
+    box-sizing: border-box;
+    padding: 5px 10px;
+border: none;
+border-radius: 5px;
+  cursor: pointer;  
+}
+#delete{
+    background-color: white;
+    color: lightgreen;
+    border: 1px solid lightgreen;
+margin-left: 5px;
+}
+#list{
+    list-style-type: none;
+     padding-left: 0px;
+     margin-top: 20px;
+
+   
+}
+li{margin-bottom: 2px;
+}
+a{
+    color: lightgreen;
+    text-decoration: none;
+    
+}
