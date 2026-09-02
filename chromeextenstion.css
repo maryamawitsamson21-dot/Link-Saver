@@ -17,7 +17,7 @@ body{ min-width: 300px;
 }
 button{
     color: white;
-    background-color: lightgreen;
+    background-color: green;
     
     box-sizing: border-box;
     padding: 5px 10px;
@@ -26,9 +26,9 @@ border-radius: 5px;
   cursor: pointer;  
 }
 #delete{
-    background-color: white;
-    color: lightgreen;
-    border: 1px solid lightgreen;
+    background-color: red;
+    color: white;
+    border: 1px solid lightcoral;
 margin-left: 5px;
 }
 #list{
@@ -41,7 +41,10 @@ margin-left: 5px;
 li{margin-bottom: 2px;
 }
 a{
-    color: lightgreen;
+    color: black;
     text-decoration: none;
     
+}
+#tab{
+    background-color: gray;
 }
